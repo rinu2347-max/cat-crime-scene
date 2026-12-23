@@ -70,7 +70,8 @@ tipped plant and soil on the left, feathers still in the air, shredded
 paper across the rug, cushions on the floor, and the feather on the cat's
 head as the final tell. Warm daylight and a tidy, cozy room behind make
 the destruction funnier by contrast — and the raised paw sells the
-wordless "it wasn't me."
+wordless "it wasn't me." At small sizes the wide eyes, raised paw and
+orange-on-cream contrast still read instantly, which is the whole gag.
 
 ## License
 
