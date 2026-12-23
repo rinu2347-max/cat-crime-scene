@@ -48,6 +48,7 @@ def main():
         return 1
     print(f"entry.png OK: square PNG {width}x{height}, {src.stat().st_size} bytes")
     print("cat beside tipped plant, feathers and shredded paper - wordless, no text")
+    print("innocent expression, raised paw, feather on head: it was not me")
     out_env = os.environ.get("MAKEFUN_OUTPUT_DIR")
     if out_env:
         print(f"copied to {copy_to(src, Path(out_env))}")

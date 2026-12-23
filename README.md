@@ -32,6 +32,7 @@ Expected output (byte count may vary):
 ```text
 entry.png OK: square PNG 1024x1024, ... bytes
 cat beside tipped plant, feathers and shredded paper - wordless, no text
+innocent expression, raised paw, feather on head: it was not me
 ```
 
 The script checks `entry.png` next to `main.py`, copies it to
